@@ -1,0 +1,27 @@
+{
+  "recommendations": [
+    "vue.volar",
+    "dbaeumer.vscode-eslint",
+    "esbenp.prettier-vscode",
+    "bradlc.vscode-tailwindcss",
+    "ms-python.python",
+    "ms-python.pylance",
+    "charliermarsh.ruff",
+    "christian-kohler.path-intellisense",
+    "kisstkondoros.vscode-gutter-preview",
+    "naumovs.color-highlight",
+    "ecmel.vscode-html-css",
+    "redhat.vscode-yaml",
+    "usernamehw.errorlens",
+    "streetsidesoftware.code-spell-checker",
+    "wix.vscode-import-cost",
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    "aaron-bond.better-comments",
+    "gruntfuggly.todo-tree",
+    "johnpapa.peacock",
+    "mikestead.dotenv",
+    "formulahendry.code-runner",
+    "pkief.material-icon-theme"
+  ]
+}
